@@ -1,0 +1,6 @@
+{
+  "name": "CNWL Quality Management System (QMS) Local Development Hub",
+  "description": "An interactive practical hub for Central and North West London NHS Foundation Trust staff to understand QMS, apply it to everyday service challenges, and build local quality plans.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
